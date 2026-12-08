@@ -1,0 +1,6 @@
+{
+  "name": "Sérène — Salon, Spa & Beauty SaaS",
+  "description": "Single-salon management system for women's luxury beauty salons and spas, featuring customer WhatsApp booking and feedback portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
